@@ -88,8 +88,9 @@ body {
 }
 
 .button-container {
-    width: 300px;
-    justify-content: center;
+    width: 600px;
+    justify-content: space-between;
+    display: flex;
 }
 
 /* Estilos de entrada de texto */
@@ -146,7 +147,7 @@ ul {
 .button-draw {
     display: flex;
     align-items: center;
-    width: 100%;
+    width: 45%;
     padding: 10px 40px;
     color: var(--color-white);
     background-color: var(--color-button);
@@ -159,4 +160,23 @@ ul {
 
 .button-draw:hover {
     background-color: var(--color-button-hover);
+}
+
+button:disabled {
+    filter: grayscale(100%);
+    cursor: not-allowed;
+}
+
+.fechar {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.fechar:hover {
+    color: darkred;
+    transform: scale(1.2);
 }
