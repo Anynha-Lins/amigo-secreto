@@ -84,3 +84,11 @@ Além das funções obrigatórias, foram adicionadas melhorias para tornar o pro
 4. Adicione no mínimo 3 nomes.
 5. Clique em **Sortear amigo** para sortear.
 6. Use **Novo Jogo** para reiniciar a brincadeira.
+
+---
+## 🏅 Badge conquistado | Challenge One Education | Alura & Oracle
+
+Este projeto foi concluído no programa **One Education | T9**, e como reconhecimento recebi o seguinte badge:
+
+![Badge da Alura](assets/badge.png)
+
